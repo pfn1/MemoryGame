@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://sey2w5u3gwnc"]
+
+[ext_resource type="Texture2D" uid="uid://3j038rmfk8sv" path="res://Assets/ui/level_select_frame_128.png" id="1_3r2e7"]
+[ext_resource type="Texture2D" uid="uid://byd5q71nwluen" path="res://Assets/ui/level_select_frame_select_128.png" id="2_anpwf"]
+[ext_resource type="Texture2D" uid="uid://05upw4ka7dlv" path="res://Assets/ui/level_select_frame_hover_128.png" id="3_uqdhg"]
+[ext_resource type="LabelSettings" uid="uid://cxahqqvtpe2ph" path="res://Resources/LabelWhite48.tres" id="4_anpwf"]
+[ext_resource type="Script" uid="uid://dpduocuvqskd3" path="res://Scenes/LevelButton/LevelButton.gd" id="4_uqdhg"]
+[ext_resource type="Script" uid="uid://b6l7ykryd7s34" path="res://Classes/LevelSetting.gd" id="5_ufld2"]
+
+[sub_resource type="Resource" id="Resource_ufld2"]
+script = ExtResource("5_ufld2")
+metadata/_custom_type_script = "uid://b6l7ykryd7s34"
+
+[node name="LevelButton" type="TextureButton" unique_id=1416108251]
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("1_3r2e7")
+texture_pressed = ExtResource("2_anpwf")
+texture_hover = ExtResource("3_uqdhg")
+script = ExtResource("4_uqdhg")
+level_setting = SubResource("Resource_ufld2")
+
+[node name="Label" type="Label" parent="." unique_id=218799133]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "0x0"
+label_settings = ExtResource("4_anpwf")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

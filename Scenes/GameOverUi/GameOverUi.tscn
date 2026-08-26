@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://n2mhrhv80tv4"]
+
+[ext_resource type="Script" uid="uid://cn2uytuf2wqro" path="res://Scenes/GameOverUi/GameOverUi.gd" id="1_8nicn"]
+[ext_resource type="FontFile" uid="uid://b6rl66kp6gxr" path="res://Assets/fonts/LuckiestGuy-Regular.ttf" id="1_j2od3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kr688"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.25021347, 0.25021344, 0.25021338, 0.6)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+corner_detail = 5
+
+[sub_resource type="LabelSettings" id="LabelSettings_8nicn"]
+font = ExtResource("1_j2od3")
+font_size = 72
+font_color = Color(0.8092913, 0.95245177, 0.78874135, 1)
+outline_size = 8
+outline_color = Color(0.42004535, 0.75785786, 0.36882067, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_mdbud"]
+font = ExtResource("1_j2od3")
+font_size = 32
+font_color = Color(0.9454394, 0.30806294, 0.3007242, 1)
+outline_size = 5
+
+[node name="GameOverUi" type="PanelContainer" unique_id=1042203637]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_kr688")
+script = ExtResource("1_8nicn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=226949339]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=32892238]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "YOU WIN"
+label_settings = SubResource("LabelSettings_8nicn")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MovesTakenLabel" type="Label" parent="VBoxContainer" unique_id=166931706]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "ASDFASDFASDF"
+label_settings = SubResource("LabelSettings_mdbud")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://cv54xv0irrap5"]
+
+[ext_resource type="Script" uid="uid://dh76ug4foo2c1" path="res://Scenes/Game/Game.gd" id="1_3k6gv"]
+[ext_resource type="FontFile" uid="uid://b6rl66kp6gxr" path="res://Assets/fonts/LuckiestGuy-Regular.ttf" id="2_gwu2e"]
+[ext_resource type="Texture2D" uid="uid://bara21cw8wv74" path="res://Assets/ui/blue_button00.png" id="3_y3kpf"]
+[ext_resource type="Texture2D" uid="uid://y6rdbfls2j4x" path="res://Assets/ui/yellow_button00.png" id="4_3k6gv"]
+[ext_resource type="Texture2D" uid="uid://djaqw3x20stty" path="res://Assets/ui/green_button00.png" id="5_1q8bt"]
+[ext_resource type="PackedScene" uid="uid://1onae5a0xenb" path="res://Scenes/Scorer/Scorer.tscn" id="6_3k6gv"]
+[ext_resource type="PackedScene" uid="uid://n2mhrhv80tv4" path="res://Scenes/GameOverUi/GameOverUi.tscn" id="7_1q8bt"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xbxml"]
+font = ExtResource("2_gwu2e")
+font_size = 24
+font_color = Color(0.7750634, 0.7750634, 0.7750634, 1)
+outline_size = 6
+outline_color = Color(0.24477637, 0.2447764, 0.24477637, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ln2h6"]
+font = ExtResource("2_gwu2e")
+font_size = 24
+font_color = Color(0.7750634, 0.7750634, 0.7750634, 1)
+outline_size = 6
+outline_color = Color(0.24477637, 0.2447764, 0.24477637, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_y3kpf"]
+font = ExtResource("2_gwu2e")
+font_size = 24
+font_color = Color(0.7750634, 0.7750634, 0.7750634, 1)
+outline_size = 6
+outline_color = Color(0.24477637, 0.2447764, 0.24477637, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_3k6gv"]
+font = ExtResource("2_gwu2e")
+font_size = 24
+font_color = Color(0.7750634, 0.7750634, 0.7750634, 1)
+outline_size = 6
+outline_color = Color(0.24477637, 0.2447764, 0.24477637, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gvja8"]
+font = ExtResource("2_gwu2e")
+font_size = 24
+font_color = Color(0.7750634, 0.7750634, 0.7750634, 1)
+outline_size = 6
+outline_color = Color(0.24477637, 0.2447764, 0.24477637, 1)
+
+[node name="Game" type="Control" unique_id=155412123]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3k6gv")
+
+[node name="HB" type="HBoxContainer" parent="." unique_id=1334897929]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Spacer" type="Control" parent="HB" unique_id=1274727009]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GridContainer" type="GridContainer" parent="HB" unique_id=1713085315]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+columns = 4
+
+[node name="Spacer2" type="Control" parent="HB" unique_id=1839081361]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VB" type="VBoxContainer" parent="HB" unique_id=365959966]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="HB" type="HBoxContainer" parent="HB/VB" unique_id=279529791]
+layout_mode = 2
+
+[node name="MovesLabel" type="Label" parent="HB/VB/HB" unique_id=881489152]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Moves"
+label_settings = SubResource("LabelSettings_xbxml")
+
+[node name="MovesCountLabel" type="Label" parent="HB/VB/HB" unique_id=1613377991]
+layout_mode = 2
+text = "000"
+label_settings = SubResource("LabelSettings_ln2h6")
+
+[node name="HB2" type="HBoxContainer" parent="HB/VB" unique_id=2099461492]
+layout_mode = 2
+
+[node name="PairsLabel" type="Label" parent="HB/VB/HB2" unique_id=295854918]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Pairs"
+label_settings = SubResource("LabelSettings_y3kpf")
+
+[node name="PairsCountLabel" type="Label" parent="HB/VB/HB2" unique_id=550320019]
+layout_mode = 2
+text = "10/10"
+label_settings = SubResource("LabelSettings_3k6gv")
+
+[node name="Control" type="Control" parent="HB/VB" unique_id=1540833041]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="ExitButton" type="TextureButton" parent="HB/VB" unique_id=1744279027]
+layout_mode = 2
+texture_normal = ExtResource("3_y3kpf")
+texture_pressed = ExtResource("4_3k6gv")
+texture_hover = ExtResource("5_1q8bt")
+
+[node name="Label" type="Label" parent="HB/VB/ExitButton" unique_id=1890143842]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "EXIT"
+label_settings = SubResource("LabelSettings_gvja8")
+
+[node name="Spacer3" type="Control" parent="HB" unique_id=1801173648]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Scorer" parent="." unique_id=524437081 instance=ExtResource("6_3k6gv")]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1849409623]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -152.5
+offset_right = 152.5
+offset_bottom = 134.0
+grow_horizontal = 2
+theme_override_constants/margin_top = 72
+
+[node name="GameOverUi" parent="MarginContainer" unique_id=1042203637 instance=ExtResource("7_1q8bt")]
+visible = false
+layout_mode = 2
+
+[connection signal="pressed" from="HB/VB/ExitButton" to="." method="_on_exit_button_pressed"]

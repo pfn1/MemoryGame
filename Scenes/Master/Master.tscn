@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cdxnhbkdl6he4"]
+
+[ext_resource type="Script" uid="uid://d1tn3o7rjq54f" path="res://Scenes/Master/Master.gd" id="1_1t0lv"]
+[ext_resource type="Texture2D" uid="uid://cmxo1dvluc66o" path="res://Assets/images/backgroundEmpty.png" id="1_h6g34"]
+[ext_resource type="PackedScene" uid="uid://gfb2qbynye3m" path="res://Scenes/Main/Main.tscn" id="2_o4rt4"]
+[ext_resource type="PackedScene" uid="uid://cv54xv0irrap5" path="res://Scenes/Game/Game.tscn" id="3_7tgqy"]
+[ext_resource type="PackedScene" uid="uid://o1gs7wnqklow" path="res://Scenes/SoundController/SoundController.tscn" id="5_qemos"]
+
+[node name="Master" type="Control" unique_id=1291223685]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1t0lv")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1130708326]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_h6g34")
+expand_mode = 1
+
+[node name="Main" parent="." unique_id=2067369060 instance=ExtResource("2_o4rt4")]
+layout_mode = 1
+
+[node name="Game" parent="." unique_id=155412123 instance=ExtResource("3_7tgqy")]
+visible = false
+layout_mode = 1
+
+[node name="SoundController" parent="." unique_id=1713715339 instance=ExtResource("5_qemos")]

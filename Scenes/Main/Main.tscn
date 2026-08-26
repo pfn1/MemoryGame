@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://gfb2qbynye3m"]
+
+[ext_resource type="LabelSettings" uid="uid://cujve3gi3jage" path="res://Resources/TitleTextGreen.tres" id="1_w20t6"]
+[ext_resource type="PackedScene" uid="uid://sey2w5u3gwnc" path="res://Scenes/LevelButton/LevelButton.tscn" id="2_qtv3y"]
+[ext_resource type="Script" uid="uid://b6l7ykryd7s34" path="res://Classes/LevelSetting.gd" id="3_aw1lf"]
+[ext_resource type="PackedScene" uid="uid://cosng4kkqdutf" path="res://Scenes/FrontSprite/FrontSprite.tscn" id="3_cmk6n"]
+[ext_resource type="Texture2D" uid="uid://dbdt6x2l20mui" path="res://Assets/glitch/woodworker_chassis.png" id="4_w20t6"]
+[ext_resource type="Texture2D" uid="uid://cpo686dx5veg3" path="res://Assets/glitch/npc_fox_fox_orangeFox_x1_iconic_png_1354839585.png.png" id="5_aw1lf"]
+[ext_resource type="Texture2D" uid="uid://sikotcedv20c" path="res://Assets/glitch/rock_metal_2.png" id="6_5s61s"]
+
+[sub_resource type="Resource" id="Resource_aw1lf"]
+script = ExtResource("3_aw1lf")
+metadata/_custom_type_script = "uid://b6l7ykryd7s34"
+
+[sub_resource type="Resource" id="Resource_5s61s"]
+script = ExtResource("3_aw1lf")
+rows = 3
+cols = 4
+metadata/_custom_type_script = "uid://b6l7ykryd7s34"
+
+[sub_resource type="Resource" id="Resource_7npjy"]
+script = ExtResource("3_aw1lf")
+rows = 4
+cols = 4
+metadata/_custom_type_script = "uid://b6l7ykryd7s34"
+
+[sub_resource type="Resource" id="Resource_dvlhv"]
+script = ExtResource("3_aw1lf")
+rows = 4
+cols = 6
+metadata/_custom_type_script = "uid://b6l7ykryd7s34"
+
+[sub_resource type="Resource" id="Resource_4vhfm"]
+script = ExtResource("3_aw1lf")
+rows = 5
+cols = 6
+metadata/_custom_type_script = "uid://b6l7ykryd7s34"
+
+[sub_resource type="Resource" id="Resource_wgovn"]
+script = ExtResource("3_aw1lf")
+rows = 6
+cols = 7
+metadata/_custom_type_script = "uid://b6l7ykryd7s34"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7npjy"]
+load_path = "res://.godot/imported/bag_moving_box.png-2ce69e2b1c82a4afca225ce0a0af236a.ctex"
+
+[node name="Main" type="Control" unique_id=2067369060]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1582606718]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.76862746, 0.49803922, 0.7607843, 0.2)
+
+[node name="VB" type="VBoxContainer" parent="." unique_id=1294963070]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -394.0
+offset_top = -202.5
+offset_right = 394.0
+offset_bottom = 202.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 100
+
+[node name="Title" type="Label" parent="VB" unique_id=1537415450]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "MEMORY MADNESS"
+label_settings = ExtResource("1_w20t6")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LevelButtonsHB" type="HBoxContainer" parent="VB" unique_id=1232053851]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="LevelButton" parent="VB/LevelButtonsHB" unique_id=1416108251 instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_setting = SubResource("Resource_aw1lf")
+
+[node name="LevelButton2" parent="VB/LevelButtonsHB" unique_id=1733232262 instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_setting = SubResource("Resource_5s61s")
+
+[node name="LevelButton3" parent="VB/LevelButtonsHB" unique_id=1490585624 instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_setting = SubResource("Resource_7npjy")
+
+[node name="LevelButton4" parent="VB/LevelButtonsHB" unique_id=963279202 instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_setting = SubResource("Resource_dvlhv")
+
+[node name="LevelButton5" parent="VB/LevelButtonsHB" unique_id=961114196 instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_setting = SubResource("Resource_4vhfm")
+
+[node name="LevelButton6" parent="VB/LevelButtonsHB" unique_id=1200729281 instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_setting = SubResource("Resource_wgovn")
+
+[node name="FrontSpritesHB" type="HBoxContainer" parent="VB" unique_id=1661882044]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 100
+
+[node name="FrontSprite" parent="VB/FrontSpritesHB" unique_id=1742930976 instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_w20t6")
+
+[node name="FrontSprite2" parent="VB/FrontSpritesHB" unique_id=1016101629 instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = SubResource("CompressedTexture2D_7npjy")
+
+[node name="FrontSprite3" parent="VB/FrontSpritesHB" unique_id=357949971 instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_aw1lf")
+flip_h = true
+
+[node name="FrontSprite4" parent="VB/FrontSpritesHB" unique_id=111595463 instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_5s61s")
+flip_v = true
+
+[node name="FrontSprite5" parent="VB/FrontSpritesHB" unique_id=733684971 instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_5s61s")
+flip_v = true
